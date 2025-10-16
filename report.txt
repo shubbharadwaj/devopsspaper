@@ -1,0 +1,33 @@
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           728M  2.3M  725M   1% /run
+/dev/nvme0n1p5  130G   19G  104G  16% /
+tmpfs           3.6G     0  3.6G   0% /dev/shm
+tmpfs           5.0M   20K  5.0M   1% /run/lock
+efivarfs        128K   46K   78K  37% /sys/firmware/efi/efivars
+/dev/nvme0n1p1  256M   95M  162M  37% /boot/efi
+tmpfs           728M  156K  727M   1% /run/user/1000
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.0Gi       254Mi        92Mi       2.7Gi       3.1Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+CPU Info:
+Model name:                              AMD Ryzen 5 5600H with Radeon Graphics
+
+Top 5 Memory Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+shubham+    4084  8.9 11.0 3531752 826152 ?      Sl   08:27   9:03 /snap/firefox/6966/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43905 -prefMapHandle 1:274538 -jsInitHandle 2:223368 -parentBuildID 20251003234612 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {938e3801-e4a8-49af-a44b-5efb5e090ea1} -parentPid 3273 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/6966/usr/lib/firefox/omni.ja -appomni /snap/firefox/6966/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/6966/usr/lib/firefox/browser 7 tab
+shubham+    4261  1.4  8.7 3154828 653272 ?      Sl   08:27   1:26 /snap/firefox/6966/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43905 -prefMapHandle 1:274538 -jsInitHandle 2:223368 -parentBuildID 20251003234612 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {7114b53c-48ca-4d91-8bc4-2ee5837ff6c3} -parentPid 3273 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/6966/usr/lib/firefox/omni.ja -appomni /snap/firefox/6966/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/6966/usr/lib/firefox/browser 9 tab
+shubham+    3273  7.0  8.7 12099312 652664 ?     Sl   08:27   7:10 /snap/firefox/6966/usr/lib/firefox/firefox --new-window
+shubham+    5840  1.7  6.6 6203604 498476 ?      Sl   08:34   1:41 /usr/lib/libreoffice/program/soffice.bin --writer file:///home/shubham-sharma/Downloads/Shell%20Scripting%20Task.docx --splash-pipe=5
+shubham+    2392  6.0  5.6 5700700 422888 ?      Ssl  08:27   6:07 /usr/bin/gnome-shell
+
+Top 5 CPU Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+shubham+    4084  8.9 11.0 3531752 826152 ?      Sl   08:27   9:03 /snap/firefox/6966/usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:43905 -prefMapHandle 1:274538 -jsInitHandle 2:223368 -parentBuildID 20251003234612 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {938e3801-e4a8-49af-a44b-5efb5e090ea1} -parentPid 3273 -crashReporter 6 -crashHelper 7 -greomni /snap/firefox/6966/usr/lib/firefox/omni.ja -appomni /snap/firefox/6966/usr/lib/firefox/browser/omni.ja -appDir /snap/firefox/6966/usr/lib/firefox/browser 7 tab
+shubham+    3273  7.0  8.7 12099312 652664 ?     Sl   08:27   7:10 /snap/firefox/6966/usr/lib/firefox/firefox --new-window
+shubham+    2392  6.0  5.6 5700700 422888 ?      Ssl  08:27   6:07 /usr/bin/gnome-shell
+shubham+    5840  1.7  6.6 6203604 498476 ?      Sl   08:34   1:41 /usr/lib/libreoffice/program/soffice.bin --writer file:///home/shubham-sharma/Downloads/Shell%20Scripting%20Task.docx --splash-pipe=5
+root         631  1.4  0.0      0     0 ?        S    08:26   1:27 [irq/79-rtw89_pci]
